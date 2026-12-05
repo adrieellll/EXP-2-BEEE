@@ -2,7 +2,7 @@
 
 | **Name:** |Adriel Dennis M| **Reg. No.:** |26012668|
 |---|---|---|---|
-| **Date:** |29/11/2026| **Batch / Section:** |26ODJ084|
+| **Date:** |05/12/2026| **Batch / Section:** |26ODJ084|
 
 ---
 
@@ -56,7 +56,10 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## CIRCUIT DIAGRAM
 
-<img width="887" height="1374" alt="WhatsApp Image 2026-11-27 at 2 21 03 PM" src="https://github.com/user-attachments/assets/e3495dfc-d222-4a70-b89c-8f908764eb3a" />
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-04 at 7 56 59 PM (3)" src="https://github.com/user-attachments/assets/2189fd9d-8568-4fcd-a4ff-b18125608b55" />
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-04 at 7 57 00 PM" src="https://github.com/user-attachments/assets/342c0f16-09e4-4d44-bbd3-73b311b6b3b1" />
+
+
 
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
@@ -67,14 +70,16 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 ### A. Open circuit test – simulation
 
-<img width="872" height="767" alt="WhatsApp Image 2026-11-27 at 2 27 03 PM" src="https://github.com/user-attachments/assets/8cda157f-e760-4574-be60-1c20d96f8471" />
+<img width="513" height="422" alt="Screenshot 2026-12-04 185513" src="https://github.com/user-attachments/assets/25791870-9b81-4f5d-b896-9a94b57decd1" />
+
 
 
 **Figure 2:** Virtual Lab simulation – open circuit test
 
 ### B. Load test – simulation
 
-<img width="701" height="612" alt="WhatsApp Image 2026-11-27 at 2 27 03 PM (1)" src="https://github.com/user-attachments/assets/74f9fb4e-97f0-4d68-9085-204786546f6f" />
+<img width="837" height="666" alt="Screenshot 2026-12-04 184622" src="https://github.com/user-attachments/assets/652b5608-40fc-47ba-86a0-bc2593c0e71b" />
+
 
 **Figure 3:** Virtual Lab simulation – load test
 
@@ -115,14 +120,16 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ### A. Open circuit characteristics (If vs Eg)
 
-<img width="713" height="1418" alt="WhatsApp Image 2026-11-27 at 2 36 19 PM" src="https://github.com/user-attachments/assets/069d3b5a-a98c-4cbf-89d5-0db29d0aca75" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-04 at 7 57 00 PM (1)" src="https://github.com/user-attachments/assets/d336ed22-8e61-4559-ae7b-2765815a052e" />
+
 
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 
-<img width="880" height="1600" alt="WhatsApp Image 2026-11-27 at 2 36 51 PM" src="https://github.com/user-attachments/assets/0322fabb-f3d5-4bca-a4d9-6d974c5e1b9e" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-04 at 7 57 00 PM (2)" src="https://github.com/user-attachments/assets/ad0d7a94-9630-452c-8bae-1ed9b440a864" />
+
 
 
 **Figure 5:** Load characteristics
